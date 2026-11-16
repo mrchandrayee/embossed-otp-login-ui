@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b1422"><title>Embossed OTP Login UI</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="shell">
+  <h1>Embossed OTP Login UI</h1>
+  <section class="login-card" aria-live="polite">
+    <div class="brand-mark" aria-hidden="true">🔐</div>
+    <h2>Secure Login</h2>
+    <p class="subtitle">Login securely using your mobile number</p>
+
+    <form id="phone-form" class="form-panel">
+      <label for="mobile">Mobile Number</label>
+      <div class="phone-field"><span>+91</span><input id="mobile" inputmode="numeric" autocomplete="tel-national" maxlength="10" placeholder="Enter mobile number" required></div>
+      <button class="primary" type="submit">Send OTP</button>
+    </form>
+
+    <form id="otp-form" class="form-panel hidden">
+      <label>Enter 6 Digit OTP</label>
+      <div class="otp-row" role="group" aria-label="Six digit OTP">
+        <input class="otp" aria-label="OTP digit 1" inputmode="numeric" maxlength="1" autocomplete="one-time-code">
+        <input class="otp" aria-label="OTP digit 2" inputmode="numeric" maxlength="1">
+        <input class="otp" aria-label="OTP digit 3" inputmode="numeric" maxlength="1">
+        <input class="otp" aria-label="OTP digit 4" inputmode="numeric" maxlength="1">
+        <input class="otp" aria-label="OTP digit 5" inputmode="numeric" maxlength="1">
+        <input class="otp" aria-label="OTP digit 6" inputmode="numeric" maxlength="1">
+      </div>
+      <button class="primary" type="submit">Verify OTP</button>
+      <p class="resend">Didn't receive OTP? <button type="button" id="resend">Resend in <span id="timer">25</span>s</button></p>
+    </form>
+    <p class="status success" id="status">✓ OTP sent successfully</p>
+    <p class="status error hidden" id="error"></p>
+    <p class="demo hidden" id="demo">Demo OTP: <strong>123456</strong></p>
+  </section>
+  <footer>Comment "OTP" for xode</footer>
+</main>
+<script src="script.js"></script>
+</body></html>
